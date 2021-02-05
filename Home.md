@@ -15,6 +15,6 @@ Design/Implementation:
 Video Link:
 
 Conclusion:
-i: Learning how to create classes and creating instances to get the average salary of the company. Also, learning how to use web scraping by passing in the wiki link. Lastly how to create a float vector array and reshaping it.
+i: Learning how to create classes and creating instances to get the average salary of the company. Also, learning how to use web scraping by passing in a wiki link. Lastly how to create a float vector array and reshaping it.
 
-ii: I hadn't worked with classes much in python, so learning how to use them understanding was bit challenging. Also, I had never used web scraping so had to learn that. Overall with time I was able to figure out most of the challenges I face. 
+ii: I hadn't worked with classes much in python, so learning how to use them and understanding was bit challenging. Also, I had never used web scraping so had to learn that. Overall with time I was able to figure out most of the challenges I face. 
