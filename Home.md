@@ -13,6 +13,7 @@ Design/Implementation:
 ![](https://github.com/irfancheemaa/LAB3/blob/main/images/6.PNG)
 
 Video Link:
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=98d68650-bb7e-4841-9db8-acc60167b938
 
 Conclusion:
 i: Learning how to create classes and creating instances to get the average salary of the company. Also, learning how to use web scraping by passing in a wiki link. Lastly how to create a float vector array and reshaping it.
